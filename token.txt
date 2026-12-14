@@ -1,0 +1,4 @@
+token: 
+9062286074:AAHzp9UkzDThmMxmHWMew4oOWNiParkjqDM
+username:
+@SchoolHelperForMe_bot
